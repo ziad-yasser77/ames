@@ -1,0 +1,9 @@
+streamlit>=1.40
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+scipy>=1.11
+cloudpickle>=3.0
+plotly>=5.20
+matplotlib>=3.8
+pytest>=8.0
